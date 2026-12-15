@@ -44,6 +44,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Draftwise](https://www.draftwise.com/) - Suggests drafting language in Word with links to the firm’s source precedents.
 - [EvenUp](https://www.evenuplaw.com/) - Drafts personal injury demand letters with references to supporting records and exhibits.
 - [Law Insider](https://www.lawinsider.com/) - Drafts clauses and compares proposed language against examples in a contract database.
+- [PickPDF](https://pickpdf.app/) - Uses on-device AI to suggest rewrites for selected clauses and lets you edit the text directly in the PDF.
 - [Supio](https://www.supio.com/) - Organizes medical records into chronologies and drafts demands for plaintiff attorneys.
 
 ## E-Discovery
