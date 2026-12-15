@@ -34,7 +34,6 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 - [Juro](https://juro.com/) - Answers questions about stored agreements with citations and suggests edits to incoming contracts.
 - [Leah](https://leahai.com/) - Reviews nondisclosure agreements and tracks obligations across vendor contracts.
 - [LinkSquares](https://linksquares.com/) - Extracts key terms and obligations from signed agreements for portfolio searches.
-- [Luminance](https://www.luminance.com/) - Checks proposed terms against negotiation playbooks and previous agreements.
 - [Spellbook](https://spellbook.com/) - Proposes contract redlines based on a firm’s prior agreements.
 - [Zuva](https://zuva.ai/) - Identifies provisions such as exclusivity and noncompete clauses during acquisition due diligence.
 
