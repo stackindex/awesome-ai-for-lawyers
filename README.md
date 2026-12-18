@@ -5,6 +5,8 @@
 
 Find AI tools for legal research, drafting, document review and running a practice. Check jurisdiction coverage and verify citations against primary sources. This directory does not provide legal advice.
 
+⭐ **Found this list useful?** Star the repository to support its continued maintenance and easily find it again.
+
 > **Sponsor this directory** · [Ask about the top placement](https://github.com/stackindex/awesome-ai-for-lawyers/issues/new?template=sponsorship.yml) (public inquiry). Paid placements carry an **Ad** label. [Sponsorship policy](CONTRIBUTING.md#sponsorship)
 
 ## Find a tool
